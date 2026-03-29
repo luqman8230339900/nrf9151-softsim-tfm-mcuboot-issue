@@ -1,0 +1,8 @@
+{
+    "nrf-connect.applications": [
+        "${workspaceFolder}\\app"
+    ],
+    "nrf-connect.debugging.bindings": {
+        "${workspaceFolder}/app/build/app": "Launch app/build/app"
+    }
+}

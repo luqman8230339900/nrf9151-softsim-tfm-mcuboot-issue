@@ -1,0 +1,25 @@
+manifest:
+  version: "1.0"
+
+  remotes:
+    - name: ncs
+      url-base: https://github.com/nrfconnect
+    - name: onomondo
+      url-base: https://github.com/onomondo
+
+  projects:
+    - name: nrf
+      repo-path: sdk-nrf
+      remote: ncs
+      revision: v3.2.2
+      import: true 
+    
+    - name: nrf-softsim
+      remote: onomondo
+      repo-path: nrf-softsim
+      revision: chore/ncs_320
+      path: modules/lib/onomondo-softsim
+
+  self:
+    path: proxiCure-firmware
+    west-commands: scripts/west-commands.yml
